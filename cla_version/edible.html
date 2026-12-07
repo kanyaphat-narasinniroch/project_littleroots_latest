@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>พืชกินได้ (edible plants) - Little Roots</title>
+    <link rel="icon" type="image/png" href="img/topic_edi.png">
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+    <!-- ฟอนต์ Prompt และ Mali สไตล์อบอุ่น เป็นมิตรกับเด็ก -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mali:wght@400;500;600;700&amp;family=Prompt:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;display=swap"
+      rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <link href="edible.css" rel="stylesheet">
+  </head>
+  <body data-nav="food">
+    <!-- เมนูด้านบน (สร้างโดย header.js) -->
+    <div id="site-header"></div>
+    <script src="header.js"></script>
+    <!-- Breadcrumb / Back button bar -->
+    <div class="container breadcrumb-section">
+      <a class="back-home-link" href="index.html">
+        <span>← ย้อนกลับไปหน้าแรก / Back to Home</span>
+      </a>
+    </div>
+
+    <!-- Main Body Container -->
+    <div class="container">
+      <!-- Category Hero Banner -->
+      <section class="category-banner-card">
+        <div>
+          <div class="banner-badge-row">
+            <span class="badge-category-pill">🥕 หมวดหมู่: พืชกินได้ (edible plants)</span>
+            <span class="badge-count-pill">✨ 12 ชนิด พืชในหมวดหมู่นี้</span>
+          </div>
+          <h1 class="banner-title">รวมพันธุ์<span>พืชกินได้</span>ผักพื้นบ้าน ผลไม้ไทย และเครื่องเทศ</h1>
+          <p class="banner-desc">
+            สำรวจผักสวนครัวริมรั้ว ผลไม้ไทยรสเลิศ และเครื่องเทศหอมๆ ที่ปลูกง่าย อุดมด้วยวิตามินและสารอาหาร พร้อมเกร็ดน่ารู้ในการนำมาปรุงอาหาร
+          </p>
+        </div>
+        <div class="banner-pixel-deco">
+          <div class="deco-flower-box" title="พืชกินได้">🌿</div>
+          <div class="deco-flower-box" title="พืชกินได้">🪴</div>
+        </div>
+      </section>
+
+      <!-- Two-Column Body Layout -->
+      <div class="listing-layout">
+        <!-- Left Sidebar: Filter & Guide -->
+        <aside class="sidebar-filter-card">
+          <h3 class="filter-header-title"><span>🔍</span> <span>ค้นหาพืชกินได้</span></h3>
+          <!-- Filter Search Input -->
+          <div class="filter-search-box">
+            <input
+              class="filter-search-input"
+              data-filter-search
+              placeholder="พิมพ์ชื่อพืชกินได้ / สรรพคุณ..."
+              type="text">
+            <span class="filter-search-icon">🔎</span>
+          </div>
+          <!-- Sub-Category Filter -->
+          <div class="filter-group">
+            <h4 class="filter-group-title">🌱 กลุ่มย่อย (Sub-Category)</h4>
+            <div class="filter-checkbox-list">
+              <label class="custom-checkbox-label">
+                <input checked data-filter-group="sub" type="checkbox" value="veg">
+                <span>ผักพื้นบ้านและผักริมรั้ว (Local Vegetables)</span>
+              </label>
+              <label class="custom-checkbox-label">
+                <input checked data-filter-group="sub" type="checkbox" value="fruit">
+                <span>ผลไม้พื้นเมือง (Native Fruits)</span>
+              </label>
+              <label class="custom-checkbox-label">
+                <input checked data-filter-group="sub" type="checkbox" value="spice">
+                <span>เครื่องเทศและพืชแต่งกลิ่น (Spices &amp; Aromatics)</span>
+              </label>
+            </div>
+          </div>
+          <!-- Part Eaten Filter -->
+          <div class="filter-group">
+            <h4 class="filter-group-title">🥗 ส่วนที่กิน (Part Eaten)</h4>
+            <div class="filter-checkbox-list">
+              <label class="custom-checkbox-label">
+                <input checked data-filter-group="part" type="checkbox" value="leaf">
+                <span>ใบและยอดอ่อน (Leaves &amp; Shoots)</span>
+              </label>
+              <label class="custom-checkbox-label">
+                <input checked data-filter-group="part" type="checkbox" value="stem">
+                <span>ก้านและลำต้น (Stalks &amp; Stems)</span>
+              </label>
+              <label class="custom-checkbox-label">
+                <input checked data-filter-group="part" type="checkbox" value="fruit">
+                <span>ผลและเมล็ด (Fruits &amp; Seeds)</span>
+              </label>
+            </div>
+          </div>
+          <!-- Friendly Pixel-Art Guide NPC Character -->
+          <div class="sidebar-npc-widget">
+            <div class="sidebar-bubble">
+              "พืชกินได้ต้องล้างให้สะอาดและปรุงให้ถูกวิธี ถ้าไม่แน่ใจว่าเป็นพืชอะไร อย่าเก็บมากินเองนะ!"
+            </div>
+            <div class="sidebar-npc-row">
+              <!-- Pixel Avatar NPC Sprite -->
+              <img src="img/character/4.png" alt="">
+            </div>
+          </div>
+        </aside>
+        <!-- Main Content Area: Header Bar + 2-Column Cards Grid -->
+        <main>
+          <!-- Content Top Header Bar -->
+          <div class="content-header-bar">
+            <div class="content-header-left">
+              <h2 class="content-category-heading">หมวดหมู่: พืชกินได้</h2>
+              <span class="species-found-badge" data-result-count>
+                ค้นพบ 12 ชนิด / 12 species found
+              </span>
+            </div>
+            <div class="content-sort-options">
+              <span class="sort-label">เรียงตาม:</span>
+              <button class="sort-btn active" data-sort="az" type="button">A-Z</button>
+              <button class="sort-btn" data-sort="popular" type="button">Popular</button>
+            </div>
+          </div>
+          <!-- 2-Column Grid (6 Rows, 12 Plants) -->
+          <div class="plants-listing-grid" data-plant-grid>
+
+            <!-- 1. ชะอม -->
+            <article class="listing-plant-card" data-id="chaom" data-part="leaf" data-sub="veg">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🌿</span>
+                <img src="img/edible/chaom.jpg" alt="ชะอม" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">ชะอม</h3>
+                </div>
+                <div class="plant-sci-name">Cha-om / Acacia pennata</div>
+                <p class="plant-brief">
+                  ยอดอ่อนมีรสมันและกลิ่นฉุนเฉพาะตัว ยอดนิยมนำไปทอดไข่ชะอมคู่กับน้ำพริกกะปิ
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-taste">รสมัน กลิ่นฉุน</span>
+                    <span class="mini-tag tag-property-warm">กินยอดอ่อน</span>
+                  </div>
+                  <a class="view-info-btn" href="edible-detail.html?id=chaom">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 2. ผักหวานป่า -->
+            <article class="listing-plant-card" data-id="phakwanpa" data-part="leaf" data-sub="veg">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🌱</span>
+                <img src="img/edible/phakwanpa.jpg" alt="ผักหวานป่า" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">ผักหวานป่า</h3>
+                </div>
+                <div class="plant-sci-name">Pak-Waan / Melientha suavis</div>
+                <p class="plant-brief">
+                  ราชินีผักป่ารสหวานตามธรรมชาติ กรอบอร่อย เหมาะสำหรับแกงเลียงและต้มจืดหมูสับ
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-taste">รสหวานตามธรรมชาติ</span>
+                    <span class="mini-tag tag-property-warm">กินยอดอ่อน</span>
+                  </div>
+                  <a class="view-info-btn" href="edible-detail.html?id=phakwanpa">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 3. ตำลึง -->
+            <article class="listing-plant-card" data-id="tamlueng" data-part="leaf fruit" data-sub="veg">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🥒</span>
+                <img src="img/edible/tamlueng.jpg" alt="ตำลึง" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">ตำลึง</h3>
+                </div>
+                <div class="plant-sci-name">Ivy Gourd / Coccinia grandis</div>
+                <p class="plant-brief">
+                  ไม้เลื้อยริมรั้วดูแลง่าย รสจืดเย็น ธาตุอาหารสูง ช่วยบำรุงสายตาและระบบขับถ่าย
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-taste">รสจืดเย็น</span>
+                    <span class="mini-tag tag-property-warm">กินยอด ใบ ผลอ่อน</span>
+                  </div>
+                  <a class="view-info-btn" href="edible-detail.html?id=tamlueng">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 4. มะละกอ -->
+            <article class="listing-plant-card" data-id="papaya" data-part="fruit" data-sub="fruit">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🥭</span>
+                <img src="img/edible/papaya.jpg" alt="มะละกอ" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">มะละกอ</h3>
+                </div>
+                <div class="plant-sci-name">Papaya / Carica papaya</div>
+                <p class="plant-brief">
+                  ผลดิบทำส้มตำกรุบกรอบ ผลสุกเนื้อสีส้มรสหวานฉ่ำ เอนไซม์ปาเปนช่วยย่อยอาหารได้ดีเยี่ยม
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-taste">ผลสุกหวานฉ่ำ ผลดิบจืดกรอบ</span>
+                    <span class="mini-tag tag-property-warm">กินผลดิบ-ผลสุก</span>
+                  </div>
+                  <a class="view-info-btn" href="edible-detail.html?id=papaya">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 5. มังคุด -->
+            <article class="listing-plant-card" data-id="mangosteen" data-part="fruit" data-sub="fruit">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🍇</span>
+                <img src="img/edible/mangosteen.jpg" alt="มังคุด" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">มังคุด</h3>
+                </div>
+                <div class="plant-sci-name">Mangosteen / Garcinia mangostana</div>
+                <p class="plant-brief">
+                  ราชินีแห่งผลไม้ไทย เนื้อขาวบริสุทธิ์ รสชาติหวานอมเปรี้ยว สดชื่นคลายร้อน
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-taste">หวานอมเปรี้ยว</span>
+                    <span class="mini-tag tag-property-warm">กินเนื้อผล</span>
+                  </div>
+                  <a class="view-info-btn" href="edible-detail.html?id=mangosteen">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 6. ขนุน -->
+            <article class="listing-plant-card" data-id="jackfruit" data-part="fruit" data-sub="fruit">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🍈</span>
+                <img src="img/edible/jackfruit.jpg" alt="ขนุน" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">ขนุน</h3>
+                </div>
+                <div class="plant-sci-name">Jackfruit / Artocarpus heterophyllus</div>
+                <p class="plant-brief">
+                  ยวงสีเหลืองทองรสหวานหอมกรอบ ส่วนผลอ่อนนำมาปรุงแกงคั่วหรือตำขนุนรสเลิศ
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-taste">หวานหอม</span>
+                    <span class="mini-tag tag-property-warm">กินยวง ผลอ่อน เมล็ด</span>
+                  </div>
+                  <a class="view-info-btn" href="edible-detail.html?id=jackfruit">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 7. ตะลิงปลิง -->
+            <article class="listing-plant-card" data-id="bilimbi" data-part="fruit" data-sub="fruit">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🍋</span>
+                <img src="img/edible/bilimbi.jpg" alt="ตะลิงปลิง" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">ตะลิงปลิง</h3>
+                </div>
+                <div class="plant-sci-name">Bilimbi / Averrhoa bilimbi</div>
+                <p class="plant-brief">
+                  ผลไม้รสเปรี้ยวจี๊ดถึงใจ นิยมนำมาใส่ต้มยำ ยำ หรือทานคู่กับกะปิหวานเติมความสดชื่น
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-taste">เปรี้ยวจี๊ด</span>
+                    <span class="mini-tag tag-property-warm">กินผลสด</span>
+                  </div>
+                  <a class="view-info-btn" href="edible-detail.html?id=bilimbi">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 8. ผักกูด -->
+            <article class="listing-plant-card" data-id="pakkut" data-part="leaf" data-sub="veg">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🥬</span>
+                <img src="img/edible/pakkut.jpg" alt="ผักกูด" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">ผักกูด</h3>
+                </div>
+                <div class="plant-sci-name">Paco Fern / Diplazium esculentum</div>
+                <p class="plant-brief">
+                  เฟิร์นทานได้ที่เจริญเติบโตเฉพาะแหล่งน้ำสะอาด ยอดม้วนกรอบ เหมาะทำยำผักกูดกุ้งสด
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-taste">รสจืดกรอบ</span>
+                    <span class="mini-tag tag-property-warm">กินยอดอ่อน</span>
+                  </div>
+                  <a class="view-info-btn" href="edible-detail.html?id=pakkut">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 9. มะแขว่น -->
+            <article class="listing-plant-card" data-id="makhwaen" data-part="fruit" data-sub="spice">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🌶️</span>
+                <img src="img/edible/makhwaen.jpg" alt="มะแขว่น" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">มะแขว่น</h3>
+                </div>
+                <div class="plant-sci-name">Northern Pepper / Zanthoxylum limonella</div>
+                <p class="plant-brief">
+                  เครื่องเทศล้านนาเอกลักษณ์ กลิ่นหอมซ่าเป็นเอกลักษณ์ นิยมใส่ในลาบคั่วและแกงแค
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-taste">หอมซ่า ชาลิ้นเล็กน้อย</span>
+                    <span class="mini-tag tag-property-warm">ใช้ผลแห้ง</span>
+                  </div>
+                  <a class="view-info-btn" href="edible-detail.html?id=makhwaen">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 10. มะกรูด -->
+            <article class="listing-plant-card" data-id="makrut" data-part="leaf fruit" data-sub="spice">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🍋</span>
+                <img src="img/edible/makrut.jpg" alt="มะกรูด" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">มะกรูด</h3>
+                </div>
+                <div class="plant-sci-name">Kaffir Lime / Citrus hystrix</div>
+                <p class="plant-brief">
+                  ผิวมะกรูดและใบหอมฉุน ขาดไม่ได้ในต้มยำและพริกแกง มีน้ำมันหอมระเหยช่วยให้ผ่อนคลาย
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-taste">หอมฉุน เปรี้ยว</span>
+                    <span class="mini-tag tag-property-warm">ใช้ใบ ผิว น้ำ</span>
+                  </div>
+                  <a class="view-info-btn" href="edible-detail.html?id=makrut">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 11. ผักแพว -->
+            <article class="listing-plant-card" data-id="phakphaeo" data-part="leaf" data-sub="veg">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🍃</span>
+                <img src="img/edible/phakphaeo.jpg" alt="ผักแพว" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">ผักแพว</h3>
+                </div>
+                <div class="plant-sci-name">Vietnamese Coriander / Persicaria odorata</div>
+                <p class="plant-brief">
+                  ผักพื้นบ้านกลิ่นหอมฉุน รสเผ็ดปร่าเล็กน้อย นิยมกินแนมกับลาบ น้ำตก และข้าวยำปักษ์ใต้
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-taste">เผ็ดร้อนปร่า กลิ่นหอมฉุน</span>
+                    <span class="mini-tag tag-property-warm">กินใบสด</span>
+                  </div>
+                  <a class="view-info-btn" href="edible-detail.html?id=phakphaeo">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 12. สายบัว -->
+            <article class="listing-plant-card" data-id="saibua" data-part="stem" data-sub="veg">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🪷</span>
+                <img src="img/edible/saibua.jpg" alt="สายบัว" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">สายบัว</h3>
+                </div>
+                <div class="plant-sci-name">Water Lily Stem / Nymphaea lotus (บัวสาย)</div>
+                <p class="plant-brief">
+                  พืชน้ำ ก้านดอกบัวสายอุ้มน้ำ รสจืดกรอบหวานอ่อนๆ นิยมนำมาทำต้มกะทิสายบัวปลาทูสดรสกลมกล่อม
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-taste">รสจืดกรอบ หวานอ่อนๆ</span>
+                    <span class="mini-tag tag-property-warm">กินก้านดอก</span>
+                  </div>
+                  <a class="view-info-btn" href="edible-detail.html?id=saibua">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+            <p class="no-result-message" data-empty-message hidden>
+              ไม่พบพืชที่ตรงกับคำค้นหา ลองเปลี่ยนคำค้นหรือตัวกรองดูนะ
+            </p>
+          </div>
+        </main>
+      </div>
+    </div>
+    <!-- ส่วนท้ายเว็บ (สร้างโดย footer.js) -->
+    <div id="site-footer"></div>
+    <script src="footer.js"></script>
+    <script src="edible.js"></script>
+    <script src="listing.js"></script>
+  </body>
+</html>

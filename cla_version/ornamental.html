@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>ไม้ประดับ (Ornamental Plants) - Little Roots</title>
+    <link rel="icon" type="image/png" href="img/topic_orn.png">
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+    <!-- ฟอนต์ Prompt และ Mali สไตล์อบอุ่น เป็นมิตรกับเด็ก -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mali:wght@400;500;600;700&amp;family=Prompt:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;display=swap"
+      rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <link href="ornamental.css" rel="stylesheet">
+  </head>
+  <body data-nav="ornamental">
+    <!-- เมนูด้านบน (สร้างโดย header.js) -->
+    <div id="site-header"></div>
+    <script src="header.js"></script>
+    <!-- Breadcrumb / Back button bar -->
+    <div class="container breadcrumb-section">
+      <a class="back-home-link" href="index.html">
+        <span>← ย้อนกลับไปหน้าแรก / Back to Home</span>
+      </a>
+    </div>
+
+    <!-- Main Body Container -->
+    <div class="container">
+      <!-- Category Hero Banner -->
+      <section class="category-banner-card">
+        <div>
+          <div class="banner-badge-row">
+            <span class="badge-category-pill">🌸 หมวดหมู่: ไม้ประดับ (Ornamental Plants)</span>
+            <span class="badge-count-pill">✨ 12 ชนิด พืชในหมวดหมู่นี้</span>
+          </div>
+          <h1 class="banner-title">รวมพันธุ์<span>ไม้ประดับ</span>ไม้ดอก ไม้มงคล และไม้จัดสวน</h1>
+          <p class="banner-desc">
+            สำรวจไม้ดอกสีสวย ไม้มงคลคู่บ้านคนไทย และไม้จัดสวนที่ช่วยให้บ้านและสวนน่าอยู่ พร้อมเกร็ดน่ารู้เรื่องการปลูกและดูแล
+          </p>
+        </div>
+        <div class="banner-pixel-deco">
+          <div class="deco-flower-box" title="ไม้ดอก">🌸</div>
+          <div class="deco-flower-box" title="ไม้ประดับ">🪴</div>
+        </div>
+      </section>
+
+      <!-- Two-Column Body Layout -->
+      <div class="listing-layout">
+        <!-- Left Sidebar: Filter & Guide -->
+        <aside class="sidebar-filter-card">
+          <h3 class="filter-header-title"><span>🔍</span> <span>ค้นหาไม้ประดับ</span></h3>
+          <!-- Filter Search Input -->
+          <div class="filter-search-box">
+            <input
+              class="filter-search-input"
+              data-filter-search
+              placeholder="ไม้ประดับ / ลักษณะเด่น..."
+              type="text">
+            <span class="filter-search-icon">🔎</span>
+          </div>
+          <!-- Sub-Category Filter -->
+          <div class="filter-group">
+            <h4 class="filter-group-title">🌱 กลุ่มย่อย (Sub-Category)</h4>
+            <div class="filter-checkbox-list">
+              <label class="custom-checkbox-label">
+                <input checked data-filter-group="sub" type="checkbox" value="flower">
+                <span>ไม้ดอกไทย (Thai Flowers)</span>
+              </label>
+              <label class="custom-checkbox-label">
+                <input checked data-filter-group="sub" type="checkbox" value="lucky">
+                <span>ไม้มงคลและความเชื่อ (Lucky &amp; Traditional Plants)</span>
+              </label>
+              <label class="custom-checkbox-label">
+                <input checked data-filter-group="sub" type="checkbox" value="garden">
+                <span>ไม้จัดสวน (Garden &amp; Indoor Plants)</span>
+              </label>
+            </div>
+          </div>
+          <!-- Highlight Filter -->
+          <div class="filter-group">
+            <h4 class="filter-group-title">✨ จุดเด่น (Highlights)</h4>
+            <div class="filter-checkbox-list">
+              <label class="custom-checkbox-label">
+                <input checked data-filter-group="part" type="checkbox" value="bloom">
+                <span>ดอกสวยงาม (Showy Blooms)</span>
+              </label>
+              <label class="custom-checkbox-label">
+                <input checked data-filter-group="part" type="checkbox" value="fragrant">
+                <span>กลิ่นหอม (Fragrance)</span>
+              </label>
+              <label class="custom-checkbox-label">
+                <input checked data-filter-group="part" type="checkbox" value="foliage">
+                <span>ใบและทรงต้นสวย (Foliage &amp; Form)</span>
+              </label>
+            </div>
+          </div>
+          <!-- Friendly Pixel-Art Guide NPC Character -->
+          <div class="sidebar-npc-widget">
+            <div class="sidebar-bubble">
+              "ต้นไม้สวยๆ ไม่ได้กินได้ทุกต้นนะ! ล้างมือหลังจับต้นไม้ และอย่าเอาใบหรือดอกเข้าปากเด็ดขาด"
+            </div>
+            <div class="sidebar-npc-row">
+              <!-- Pixel Avatar NPC Sprite -->
+              <img src="img/character/6.png" alt="">
+            </div>
+          </div>
+        </aside>
+        <!-- Main Content Area: Header Bar + 2-Column Cards Grid -->
+        <main>
+          <!-- Content Top Header Bar -->
+          <div class="content-header-bar">
+            <div class="content-header-left">
+              <h2 class="content-category-heading">หมวดหมู่: ไม้ประดับ</h2>
+              <span class="species-found-badge" data-result-count>
+                ค้นพบ 12 ชนิด / 12 species found
+              </span>
+            </div>
+            <div class="content-sort-options">
+              <span class="sort-label">เรียงตาม:</span>
+              <button class="sort-btn active" data-sort="az" type="button">A-Z</button>
+              <button class="sort-btn" data-sort="popular" type="button">Popular</button>
+            </div>
+          </div>
+          <!-- 2-Column Grid (6 Rows, 12 Plants) -->
+          <div class="plants-listing-grid" data-plant-grid>
+
+            <!-- 1. กล้วยไม้ -->
+            <article class="listing-plant-card" data-id="dendrobium" data-part="bloom" data-sub="flower">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🌺</span>
+                <img src="img/ornamental/dendrobium.jpg" alt="กล้วยไม้" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">กล้วยไม้</h3>
+                </div>
+                <div class="plant-sci-name">Orchid / Dendrobium spp.</div>
+                <p class="plant-brief">
+                  ไม้ดอกสีสันสดใสที่คนไทยปลูกกันมานาน ตกแต่งบ้านและส่งออกไปทั่วโลก
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-orn-pink">ดอกสีสันสดใส</span>
+                    <span class="mini-tag tag-orn-green">ส่งออกชื่อดัง</span>
+                  </div>
+                  <a class="view-info-btn" href="ornamental-detail.html?id=dendrobium">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 2. ดาวเรือง -->
+            <article class="listing-plant-card" data-id="marigold" data-part="bloom" data-sub="flower">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🌼</span>
+                <img src="img/ornamental/marigold.jpg" alt="ดาวเรือง" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">ดาวเรือง</h3>
+                </div>
+                <div class="plant-sci-name">Marigold / Tagetes erecta</div>
+                <p class="plant-brief">
+                  ดอกซ้อนสีเหลืองส้มสดใส ปลูกง่ายโตเร็ว นิยมใช้ร้อยมาลัยและบูชาพระ
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-orn-pink">บูชาพระ</span>
+                    <span class="mini-tag tag-orn-green">ปลูกง่าย</span>
+                  </div>
+                  <a class="view-info-btn" href="ornamental-detail.html?id=marigold">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 3. ชบา -->
+            <article class="listing-plant-card" data-id="hibiscus" data-part="bloom" data-sub="flower">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🌺</span>
+                <img src="img/ornamental/hibiscus.jpg" alt="ชบา" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">ชบา</h3>
+                </div>
+                <div class="plant-sci-name">Hibiscus / Hibiscus rosa-sinensis</div>
+                <p class="plant-brief">
+                  ไม้พุ่มดอกใหญ่หลากสี ดอกบานวันเดียวแล้วโรย แต่ออกดอกใหม่เรื่อยๆ
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-orn-pink">บานวันเดียว</span>
+                    <span class="mini-tag tag-orn-green">ทำรั้วสวย</span>
+                  </div>
+                  <a class="view-info-btn" href="ornamental-detail.html?id=hibiscus">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 4. มะลิ -->
+            <article class="listing-plant-card" data-id="jasmine" data-part="bloom fragrant" data-sub="flower">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🤍</span>
+                <img src="img/ornamental/jasmine.jpg" alt="มะลิ" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">มะลิ</h3>
+                </div>
+                <div class="plant-sci-name">Jasmine / Jasminum sambac</div>
+                <p class="plant-brief">
+                  ดอกขาวกลิ่นหอมเย็น นิยมร้อยมาลัย ไหว้พระ และเป็นสัญลักษณ์ของวันแม่
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-orn-pink">ดอกหอมขาว</span>
+                    <span class="mini-tag tag-orn-green">ดอกไม้วันแม่</span>
+                  </div>
+                  <a class="view-info-btn" href="ornamental-detail.html?id=jasmine">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 5. เข็ม -->
+            <article class="listing-plant-card" data-id="ixora" data-part="bloom" data-sub="flower">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">💮</span>
+                <img src="img/ornamental/ixora.jpg" alt="เข็ม" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">เข็ม</h3>
+                </div>
+                <div class="plant-sci-name">Ixora / Ixora chinensis</div>
+                <p class="plant-brief">
+                  ไม้พุ่มดอกเป็นช่อกลมสีแดงส้ม นิยมใช้ไหว้ครู ปลูกเป็นพุ่มเตี้ยหรือรั้วเตี้ยได้ดี
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-orn-pink">ดอกไม้ไหว้ครู</span>
+                    <span class="mini-tag tag-orn-green">ทนแดดจัด</span>
+                  </div>
+                  <a class="view-info-btn" href="ornamental-detail.html?id=ixora">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 6. ราชพฤกษ์ -->
+            <article class="listing-plant-card" data-id="cassiafistula" data-part="bloom" data-sub="lucky">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🌳</span>
+                <img src="img/ornamental/cassiafistula.jpg" alt="ราชพฤกษ์" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">ราชพฤกษ์</h3>
+                </div>
+                <div class="plant-sci-name">Golden Shower Tree / Cassia fistula</div>
+                <p class="plant-brief">
+                  ดอกไม้ประจำชาติไทย ช่อดอกสีเหลืองห้อยระย้าสวยงามในช่วงหน้าร้อน
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-orn-pink">ดอกไม้ประจำชาติ</span>
+                    <span class="mini-tag tag-orn-green">ช่อเหลืองระย้า</span>
+                  </div>
+                  <a class="view-info-btn" href="ornamental-detail.html?id=cassiafistula">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 7. ไผ่สีสุก -->
+            <article class="listing-plant-card" data-id="bambusavulgaris" data-part="foliage" data-sub="lucky">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🎋</span>
+                <img src="img/ornamental/bambusavulgaris.jpg" alt="ไผ่สีสุก" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">ไผ่สีสุก</h3>
+                </div>
+                <div class="plant-sci-name">Common Bamboo / Bambusa vulgaris</div>
+                <p class="plant-brief">
+                  ไผ่กอใหญ่ลำสีเหลืองสด คนไทยนิยมปลูกเป็นไม้มงคลคู่บ้านตามความเชื่อ
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-orn-pink">ไม้มงคลนาม</span>
+                    <span class="mini-tag tag-orn-green">ลำสีเหลืองสด</span>
+                  </div>
+                  <a class="view-info-btn" href="ornamental-detail.html?id=bambusavulgaris">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 8. แก้ว -->
+            <article class="listing-plant-card" data-id="murraya" data-part="fragrant foliage" data-sub="lucky">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🌿</span>
+                <img src="img/ornamental/murraya.jpg" alt="แก้ว" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">แก้ว</h3>
+                </div>
+                <div class="plant-sci-name">Orange Jasmine / Murraya paniculata</div>
+                <p class="plant-brief">
+                  ไม้พุ่มใบเขียวเป็นมัน ดอกขาวหอมละมุน ตัดแต่งเป็นทรงได้ นิยมปลูกเป็นไม้มงคล
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-orn-pink">ดอกหอมขาว</span>
+                    <span class="mini-tag tag-orn-green">ตัดแต่งทรงได้</span>
+                  </div>
+                  <a class="view-info-btn" href="ornamental-detail.html?id=murraya">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 9. เฟิร์น -->
+            <article class="listing-plant-card" data-id="bostonfern" data-part="foliage" data-sub="garden">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🌿</span>
+                <img src="img/ornamental/bostonfern.jpg" alt="เฟิร์น" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">เฟิร์น</h3>
+                </div>
+                <div class="plant-sci-name">Boston Fern / Nephrolepis exaltata</div>
+                <p class="plant-brief">
+                  ใบเขียวฟูโค้งเป็นพุ่ม ชอบแดดรำไรและความชื้น เหมาะแขวนระเบียงบ้าน
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-orn-pink">ใบเขียวฟู</span>
+                    <span class="mini-tag tag-orn-green">ชอบความชื้น</span>
+                  </div>
+                  <a class="view-info-btn" href="ornamental-detail.html?id=bostonfern">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 10. พลูด่าง -->
+            <article class="listing-plant-card" data-id="pothos" data-part="foliage" data-sub="garden">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🍃</span>
+                <img src="img/ornamental/pothos.jpg" alt="พลูด่าง" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">พลูด่าง</h3>
+                </div>
+                <div class="plant-sci-name">Golden Pothos / Epipremnum aureum</div>
+                <p class="plant-brief">
+                  ไม้เลื้อยใบด่างเหลืองเขียว ทนแสงน้อย ปลูกในกระถางหรือแก้วน้ำก็ได้
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-orn-pink">ใบด่างสวย</span>
+                    <span class="mini-tag tag-orn-green">ปลูกในน้ำได้</span>
+                  </div>
+                  <a class="view-info-btn" href="ornamental-detail.html?id=pothos">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 11. หมากเหลือง -->
+            <article class="listing-plant-card" data-id="yellowpalm" data-part="foliage" data-sub="garden">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🌴</span>
+                <img src="img/ornamental/yellowpalm.jpg" alt="หมากเหลือง" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">หมากเหลือง</h3>
+                </div>
+                <div class="plant-sci-name">Golden Cane Palm / Dypsis lutescens</div>
+                <p class="plant-brief">
+                  ปาล์มกอก้านใบสีเหลืองทอง ใบฟูโค้งสวย ตกแต่งสวนและมุมบ้านที่มีแสงพอ
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-orn-pink">ก้านใบสีทอง</span>
+                    <span class="mini-tag tag-orn-green">ปาล์มกอสวย</span>
+                  </div>
+                  <a class="view-info-btn" href="ornamental-detail.html?id=yellowpalm">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 12. ลิ้นมังกร -->
+            <article class="listing-plant-card" data-id="snakeplant" data-part="foliage" data-sub="garden">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🪴</span>
+                <img src="img/ornamental/snakeplant.jpg" alt="ลิ้นมังกร" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">ลิ้นมังกร</h3>
+                </div>
+                <div class="plant-sci-name">Snake Plant / Dracaena trifasciata</div>
+                <p class="plant-brief">
+                  ใบตั้งตรงแข็งแรง ทนแล้งทนร่ม รดน้ำน้อย เหมาะกับคนปลูกต้นไม้มือใหม่
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-orn-pink">ใบลายสวย</span>
+                    <span class="mini-tag tag-orn-green">ดูแลง่ายมาก</span>
+                  </div>
+                  <a class="view-info-btn" href="ornamental-detail.html?id=snakeplant">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+            <p class="no-result-message" data-empty-message hidden>
+              ไม่พบพืชที่ตรงกับคำค้นหา ลองเปลี่ยนคำค้นหรือตัวกรองดูนะ
+            </p>
+          </div>
+        </main>
+      </div>
+    </div>
+    <!-- ส่วนท้ายเว็บ (สร้างโดย footer.js) -->
+    <div id="site-footer"></div>
+    <script src="footer.js"></script>
+    <script src="ornamental.js"></script>
+    <script src="listing.js"></script>
+  </body>
+</html>

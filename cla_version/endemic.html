@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>พืชหายาก &amp; ถิ่นเดียว (Rare &amp; Endemic) - Little Roots</title>
+    <link rel="icon" type="image/png" href="img/topic_endi.png">
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+    <!-- ฟอนต์ Prompt และ Mali สไตล์อบอุ่น เป็นมิตรกับเด็ก -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mali:wght@400;500;600;700&amp;family=Prompt:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;display=swap"
+      rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <link href="endemic.css" rel="stylesheet">
+  </head>
+  <body data-nav="rare">
+    <!-- เมนูด้านบน (สร้างโดย header.js) -->
+    <div id="site-header"></div>
+    <script src="header.js"></script>
+    <!-- Breadcrumb / Back button bar -->
+    <div class="container breadcrumb-section">
+      <a class="back-home-link" href="index.html">
+        <span>← ย้อนกลับไปหน้าแรก / Back to Home</span>
+      </a>
+    </div>
+
+    <!-- Main Body Container -->
+    <div class="container">
+      <!-- Category Hero Banner -->
+      <section class="category-banner-card">
+        <div>
+          <div class="banner-badge-row">
+            <span class="badge-category-pill">🌺 หมวดหมู่: พืชหายาก &amp; ถิ่นเดียว (Rare &amp; Endemic)</span>
+            <span class="badge-count-pill">✨ 12 ชนิด พืชในหมวดหมู่นี้</span>
+          </div>
+          <h1 class="banner-title">รวมพันธุ์<span>พืชหายาก &amp; ถิ่นเดียว</span>ของผืนป่าไทย</h1>
+          <p class="banner-desc">
+            รู้จักพันธุ์ไม้ล้ำค่าที่พบได้เฉพาะในประเทศไทย และพืชหายากที่ต้องช่วยกันอนุรักษ์ พร้อมเกร็ดน่ารู้เรื่องถิ่นที่อยู่และการดูแลรักษา
+          </p>
+        </div>
+        <div class="banner-pixel-deco">
+          <div class="deco-flower-box" title="พืชหายาก">🌺</div>
+          <div class="deco-flower-box" title="พืชถิ่นเดียว">🌴</div>
+        </div>
+      </section>
+
+      <!-- Two-Column Body Layout -->
+      <div class="listing-layout">
+        <!-- Left Sidebar: Filter & Guide -->
+        <aside class="sidebar-filter-card">
+          <h3 class="filter-header-title"><span>🔍</span> <span>ค้นหาพืชหายาก</span></h3>
+          <!-- Filter Search Input -->
+          <div class="filter-search-box">
+            <input
+              class="filter-search-input"
+              data-filter-search
+              placeholder="พิมพ์ชื่อพืช / ลักษณะเด่น..."
+              type="text">
+            <span class="filter-search-icon">🔎</span>
+          </div>
+          <!-- Sub-Category Filter -->
+          <div class="filter-group">
+            <h4 class="filter-group-title">🌱 กลุ่มย่อย (Sub-Category)</h4>
+            <div class="filter-checkbox-list">
+              <label class="custom-checkbox-label">
+                <input checked data-filter-group="sub" type="checkbox" value="endemic">
+                <span>พืชถิ่นเดียว (Endemic Plants)</span>
+              </label>
+              <label class="custom-checkbox-label">
+                <input checked data-filter-group="sub" type="checkbox" value="rare">
+                <span>ไม้ดอกหายาก (Rare Flowering Plants)</span>
+              </label>
+              <label class="custom-checkbox-label">
+                <input checked data-filter-group="sub" type="checkbox" value="forest">
+                <span>พืชป่าที่ต้องอนุรักษ์ (Protected Forest Plants)</span>
+              </label>
+            </div>
+          </div>
+          <!-- Highlight Filter -->
+          <div class="filter-group">
+            <h4 class="filter-group-title">✨ จุดเด่น (Highlights)</h4>
+            <div class="filter-checkbox-list">
+              <label class="custom-checkbox-label">
+                <input checked data-filter-group="part" type="checkbox" value="bloom">
+                <span>ดอกสวยงามโดดเด่น (Showy Blooms)</span>
+              </label>
+              <label class="custom-checkbox-label">
+                <input checked data-filter-group="part" type="checkbox" value="foliage">
+                <span>ใบและทรงต้นสวย (Foliage &amp; Form)</span>
+              </label>
+              <label class="custom-checkbox-label">
+                <input checked data-filter-group="part" type="checkbox" value="special">
+                <span>ลักษณะพิเศษ (Special Features)</span>
+              </label>
+            </div>
+          </div>
+          <!-- Friendly Pixel-Art Guide NPC Character -->
+          <div class="sidebar-npc-widget">
+            <div class="sidebar-bubble">
+              "ถ้าเจอพืชหายากในป่า ให้ดูและถ่ายรูปเก็บไว้ ห้ามเด็ดหรือขุดไปนะ เพื่อให้ต้นไม้อยู่กับเราไปนานๆ!"
+            </div>
+            <div class="sidebar-npc-row">
+              <!-- Pixel Avatar NPC Sprite -->
+              <img src="img/character/5.png" alt="">
+            </div>
+          </div>
+        </aside>
+        <!-- Main Content Area: Header Bar + 2-Column Cards Grid -->
+        <main>
+          <!-- Content Top Header Bar -->
+          <div class="content-header-bar">
+            <div class="content-header-left">
+              <h2 class="content-category-heading">หมวดหมู่: พืชหายาก &amp; ถิ่นเดียว</h2>
+              <span class="species-found-badge" data-result-count>
+                ค้นพบ 12 ชนิด / 12 species found
+              </span>
+            </div>
+            <div class="content-sort-options">
+              <span class="sort-label">เรียงตาม:</span>
+              <button class="sort-btn active" data-sort="az" type="button">A-Z</button>
+              <button class="sort-btn" data-sort="popular" type="button">Popular</button>
+            </div>
+          </div>
+          <!-- 2-Column Grid (12 Plants) -->
+          <div class="plants-listing-grid" data-plant-grid>
+
+            <!-- 1. จำปีสิรินธร -->
+            <article class="listing-plant-card" data-id="magnoliasirindhorniae" data-part="bloom" data-sub="endemic">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🤍</span>
+                <img src="img/endemic/magnoliasirindhorniae.jpg" alt="จำปีสิรินธร" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">จำปีสิรินธร</h3>
+                </div>
+                <div class="plant-sci-name">Sirindhorn's Magnolia / Magnolia sirindhorniae</div>
+                <p class="plant-brief">
+                  ไม้ยืนต้นดอกสีขาวนวลกลิ่นหอม พบเฉพาะในประเทศไทยเท่านั้น
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-end-violet">ถิ่นเดียวของไทย</span>
+                    <span class="mini-tag tag-end-green">ไม้ยืนต้นดอกหอม</span>
+                  </div>
+                  <a class="view-info-btn" href="endemic-detail.html?id=magnoliasirindhorniae">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 2. ปาล์มเจ้าเมืองถลาง -->
+            <article class="listing-plant-card" data-id="kerriodoxa" data-part="foliage" data-sub="endemic">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🌴</span>
+                <img src="img/endemic/kerriodoxa.jpg" alt="ปาล์มเจ้าเมืองถลาง" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">ปาล์มเจ้าเมืองถลาง</h3>
+                </div>
+                <div class="plant-sci-name">Kerr's Fan Palm / Kerriodoxa elegans</div>
+                <p class="plant-brief">
+                  ปาล์มใบพัดสีเงินสวยงาม พบเฉพาะในป่าดิบชื้นของภาคใต้ไทย
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-end-violet">ถิ่นเดียวของไทย</span>
+                    <span class="mini-tag tag-end-green">ใบพัดใต้ใบสีเงิน</span>
+                  </div>
+                  <a class="view-info-btn" href="endemic-detail.html?id=kerriodoxa">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 3. เทียนเชียงดาว -->
+            <article class="listing-plant-card" data-id="impatienschiangdaoensis" data-part="bloom" data-sub="endemic">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🌸</span>
+                <img src="img/endemic/impatienschiangdaoensis.jpg" alt="เทียนเชียงดาว" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">เทียนเชียงดาว</h3>
+                </div>
+                <div class="plant-sci-name">Chiang Dao Balsam / Impatiens chiangdaoensis</div>
+                <p class="plant-brief">
+                  เทียนดอกสวยจากดอยเชียงดาว ฝักแก่ดีดเมล็ดได้เมื่อถูกสัมผัส
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-end-violet">พบที่ดอยเชียงดาว</span>
+                    <span class="mini-tag tag-end-green">ฝักดีดเมล็ด</span>
+                  </div>
+                  <a class="view-info-btn" href="endemic-detail.html?id=impatienschiangdaoensis">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 4. รองเท้านารีคางกบ -->
+            <article class="listing-plant-card" data-id="paphiopedilumexul" data-part="bloom" data-sub="endemic">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🌼</span>
+                <img src="img/endemic/paphiopedilumexul.jpg" alt="รองเท้านารีคางกบ" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">รองเท้านารีคางกบ</h3>
+                </div>
+                <div class="plant-sci-name">Southern Lady's Slipper Orchid / Paphiopedilum exul</div>
+                <p class="plant-brief">
+                  กล้วยไม้รองเท้านารีป่าหินปูนทางใต้ กลีบปากเป็นถุงรูปรองเท้า
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-end-violet">กล้วยไม้ป่าหายาก</span>
+                    <span class="mini-tag tag-end-green">กลีบปากรูปถุง</span>
+                  </div>
+                  <a class="view-info-btn" href="endemic-detail.html?id=paphiopedilumexul">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 5. พลับพลึงธาร -->
+            <article class="listing-plant-card" data-id="crinumthaianum" data-part="bloom foliage" data-sub="endemic">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">💧</span>
+                <img src="img/endemic/crinumthaianum.jpg" alt="พลับพลึงธาร" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">พลับพลึงธาร</h3>
+                </div>
+                <div class="plant-sci-name">Thai Water Crinum / Crinum thaianum</div>
+                <p class="plant-brief">
+                  พืชน้ำถิ่นเดียวของไทย ใบริบบิ้นพลิ้วน้ำ ดอกขาวหอม
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-end-violet">ถิ่นเดียวของไทย</span>
+                    <span class="mini-tag tag-end-green">พืชน้ำใบริบบิ้น</span>
+                  </div>
+                  <a class="view-info-btn" href="endemic-detail.html?id=crinumthaianum">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 6. บัวผุด -->
+            <article class="listing-plant-card" data-id="rafflesiakerrii" data-part="bloom special" data-sub="rare">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🌺</span>
+                <img src="img/endemic/rafflesiakerrii.jpg" alt="บัวผุด" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">บัวผุด</h3>
+                </div>
+                <div class="plant-sci-name">Kerr's Rafflesia / Rafflesia kerrii</div>
+                <p class="plant-brief">
+                  ดอกยักษ์ไม่มีราก ลำต้น และใบ ใช้ชีวิตเป็นพืชเบียนบนเถาในป่า
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-end-violet">ดอกใหญ่ยักษ์</span>
+                    <span class="mini-tag tag-end-green">ไม่มีราก ลำต้น ใบ</span>
+                  </div>
+                  <a class="view-info-btn" href="endemic-detail.html?id=rafflesiakerrii">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 7. ฟ้ามุ่ย -->
+            <article class="listing-plant-card" data-id="vandacoerulea" data-part="bloom" data-sub="rare">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">💙</span>
+                <img src="img/endemic/vandacoerulea.jpg" alt="ฟ้ามุ่ย" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">ฟ้ามุ่ย</h3>
+                </div>
+                <div class="plant-sci-name">Blue Vanda / Vanda coerulea</div>
+                <p class="plant-brief">
+                  กล้วยไม้ป่าสีฟ้าอมม่วงลายตาข่าย หายากเพราะถูกเก็บจากป่า
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-end-violet">กล้วยไม้สีฟ้า</span>
+                    <span class="mini-tag tag-end-green">ถูกเก็บจนหายาก</span>
+                  </div>
+                  <a class="view-info-btn" href="endemic-detail.html?id=vandacoerulea">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 8. กุหลาบพันปี -->
+            <article class="listing-plant-card" data-id="rhododendronarboreum" data-part="bloom" data-sub="rare">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🌺</span>
+                <img src="img/endemic/rhododendronarboreum.jpg" alt="กุหลาบพันปี" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">กุหลาบพันปี</h3>
+                </div>
+                <div class="plant-sci-name">Tree Rhododendron / Rhododendron arboreum</div>
+                <p class="plant-brief">
+                  ไม้ดอกสีแดงสดบนยอดดอยอากาศเย็น พบได้น้อยในประเทศไทย
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-end-violet">ไม้ดอกยอดดอย</span>
+                    <span class="mini-tag tag-end-green">ชอบอากาศเย็น</span>
+                  </div>
+                  <a class="view-info-btn" href="endemic-detail.html?id=rhododendronarboreum">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 9. ชมพูภูคา -->
+            <article class="listing-plant-card" data-id="bretschneidera" data-part="bloom" data-sub="rare">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🌸</span>
+                <img src="img/endemic/bretschneidera.jpg" alt="ชมพูภูคา" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">ชมพูภูคา</h3>
+                </div>
+                <div class="plant-sci-name">Chinese Bretschneidera / Bretschneidera sinensis</div>
+                <p class="plant-brief">
+                  ต้นไม้ช่อดอกสีชมพูใหญ่สะดุดตา พบน้อยมากที่ดอยภูคา จังหวัดน่าน
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-end-violet">ช่อดอกสีชมพู</span>
+                    <span class="mini-tag tag-end-green">พบน้อยในไทย</span>
+                  </div>
+                  <a class="view-info-btn" href="endemic-detail.html?id=bretschneidera">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 10. พะยูง -->
+            <article class="listing-plant-card" data-id="dalbergiacochinchinensis" data-part="special" data-sub="forest">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🌳</span>
+                <img src="img/endemic/dalbergiacochinchinensis.jpg" alt="พะยูง" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">พะยูง</h3>
+                </div>
+                <div class="plant-sci-name">Siamese Rosewood / Dalbergia cochinchinensis</div>
+                <p class="plant-brief">
+                  ไม้เนื้อแข็งแก่นแดงม่วง ถูกลักลอบตัดจนใกล้สูญพันธุ์
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-end-violet">ไม้เนื้อแข็งมีค่า</span>
+                    <span class="mini-tag tag-end-green">ใกล้สูญพันธุ์</span>
+                  </div>
+                  <a class="view-info-btn" href="endemic-detail.html?id=dalbergiacochinchinensis">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 11. กฤษณา -->
+            <article class="listing-plant-card" data-id="aquilariacrassna" data-part="special" data-sub="forest">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🪵</span>
+                <img src="img/endemic/aquilariacrassna.jpg" alt="กฤษณา" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">กฤษณา</h3>
+                </div>
+                <div class="plant-sci-name">Agarwood / Aquilaria crassna</div>
+                <p class="plant-brief">
+                  ไม้หอมล้ำค่า ต้นสร้างยางหอมเมื่อบาดเจ็บ ถูกตัดจนหายากในป่า
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-end-violet">ไม้หอมล้ำค่า</span>
+                    <span class="mini-tag tag-end-green">ใกล้สูญพันธุ์</span>
+                  </div>
+                  <a class="view-info-btn" href="endemic-detail.html?id=aquilariacrassna">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 12. หม้อข้าวหม้อแกงลิง -->
+            <article class="listing-plant-card" data-id="nepenthes" data-part="foliage special" data-sub="forest">
+              <div class="plant-thumb-box">
+                <span class="thumb-emoji" aria-hidden="true">🫖</span>
+                <img src="img/endemic/nepenthes.jpg" alt="หม้อข้าวหม้อแกงลิง" loading="lazy">
+              </div>
+              <div class="card-info-col">
+                <div class="plant-card-title-row">
+                  <h3 class="plant-thai-title">หม้อข้าวหม้อแกงลิง</h3>
+                </div>
+                <div class="plant-sci-name">Pitcher Plant / Nepenthes spp.</div>
+                <p class="plant-brief">
+                  พืชกินแมลงที่มีกับดักรูปหม้อ บางชนิดหายากในธรรมชาติ
+                </p>
+                <div class="card-bottom-row">
+                  <div class="card-tags-list">
+                    <span class="mini-tag tag-end-violet">พืชกินแมลง</span>
+                    <span class="mini-tag tag-end-green">บางชนิดหายาก</span>
+                  </div>
+                  <a class="view-info-btn" href="endemic-detail.html?id=nepenthes">อ่านข้อมูล →</a>
+                </div>
+              </div>
+            </article>
+            <p class="no-result-message" data-empty-message hidden>
+              ไม่พบพืชที่ตรงกับคำค้นหา ลองเปลี่ยนคำค้นหรือตัวกรองดูนะ
+            </p>
+          </div>
+        </main>
+      </div>
+    </div>
+    <!-- ส่วนท้ายเว็บ (สร้างโดย footer.js) -->
+    <div id="site-footer"></div>
+    <script src="footer.js"></script>
+    <script src="endemic.js"></script>
+    <script src="listing.js"></script>
+  </body>
+</html>
