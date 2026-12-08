@@ -490,12 +490,17 @@
 
 /* Quest Guide (Interactive Guide Section) */
 .quest-guide-section {
+  
   padding: 72px 0 84px;
-}
+
+  }
 
 .quest-guide-container {
   background: linear-gradient(135deg, #274b2a 0%, #1a331c 100%);
   border: 3px solid #3c6b3e;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
   border-radius: 28px;
   padding: 44px;
   color: #ffffff;
@@ -504,6 +509,7 @@
   grid-template-columns: 1fr 1.5fr;
   gap: 40px;
   align-items: center;
+  box-sizing: border-box;
 }
 
 .guide-callout h3 {

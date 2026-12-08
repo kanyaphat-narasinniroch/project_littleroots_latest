@@ -154,7 +154,7 @@ ul {
 
 .nav-pill.active {
   background: #204e33;
-  border-color: #1b4332;
+  border-color: #431b1b;
   box-shadow: 0 4px 12px rgba(32, 78, 51, 0.28);
 }
 
@@ -182,14 +182,14 @@ ul {
   .nav-pill:hover {
     transform: translateY(-2px);
     background: #ffffff;
-    border-color: #387b3e;
+    border-color: #cf7c00;
     box-shadow: 0 4px 10px rgba(56, 123, 62, 0.12);
   }
 }
 
 .nav-pill.active {
-  background: #eef7ed;
-  border-color: #387b3e;
+  background: #ffecb7;
+  border-color: #d68b00;
 }
 
 .nav-pill-icon {
