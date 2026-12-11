@@ -129,12 +129,48 @@
   padding-top: 70px;
 }
 
-.detail-npc {
+.detail-npc-1 {
   position: absolute;
   top: 0;
   right: 12px;
   width: 64px;
   height: 80px;
+  image-rendering: pixelated;
+  z-index: 2;
+}
+.detail-npc-2 {
+  position: absolute;
+  top: 0;
+  right: 12px;
+  width: 70px;
+  height: 80px;
+  image-rendering: pixelated;
+  z-index: 2;
+}
+.detail-npc-3 {
+  position: absolute;
+  top: 0;
+  right: 12px;
+  width: 85px;
+  height: 90px;
+  image-rendering: pixelated;
+  z-index: 2;
+}
+.detail-npc-4 {
+  position: absolute;
+  top: 0;
+  right: 12px;
+  width: 80px;
+  height: 80px;
+  image-rendering: pixelated;
+  z-index: 2;
+}
+.detail-npc-5 {
+  position: absolute;
+  top: 0;
+  right: 12px;
+  width: 70px;
+  height: 90px;
   image-rendering: pixelated;
   z-index: 2;
 }

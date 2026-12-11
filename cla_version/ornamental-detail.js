@@ -23,15 +23,7 @@
 
   // sprite คนนำทาง (ตัวเดียวกับในหน้ารายการ)
   const npc = `
-    <svg class="detail-npc" fill="none" viewBox="0 0 32 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <rect fill="#2b1d0c" height="8" width="16" x="8" y="2" /><rect fill="#2b1d0c" height="8" width="4" x="6" y="6" />
-      <rect fill="#2b1d0c" height="8" width="4" x="22" y="6" /><rect fill="#ffd5b5" height="12" width="16" x="8" y="8" />
-      <rect fill="#1b1b1b" height="4" width="2" x="10" y="12" /><rect fill="#1b1b1b" height="4" width="2" x="18" y="12" />
-      <rect fill="#d95763" height="2" width="4" x="13" y="16" /><rect fill="#387b3e" height="12" width="20" x="6" y="20" />
-      <rect fill="#ffccaa" height="4" width="8" x="12" y="20" /><rect fill="#ffd5b5" height="6" width="4" x="24" y="16" />
-      <rect fill="#ffd5b5" height="6" width="4" x="2" y="22" /><rect fill="#2b4263" height="8" width="6" x="8" y="32" />
-      <rect fill="#2b4263" height="8" width="6" x="18" y="32" />
-    </svg>`;
+    <img class="detail-npc-4" src="img/character/11.png" alt="">`;
 
   host.innerHTML = `
     <section class="detail-left">
