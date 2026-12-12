@@ -642,6 +642,10 @@ html {
   line-height: 1;
   margin-bottom: 16px;
 }
+.sub-card-icon img {
+  width: 45px;
+  height:55px;
+}
 
 .sub-card-title {
   font-size: 1.25rem;
@@ -675,7 +679,7 @@ html {
 }
 
 .tag-rare {
-  background: #f9e5e8; color: #8f2a3a; border: 1px solid #ecb9c1;
+  background: #ddcfff; color: #9443ff; border: 1px solid #ecb9c1;
 }
 
 /* Responsive (home page) */
